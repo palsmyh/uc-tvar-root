@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8"?><SerializableSecurityContext xmlns:tvar="http://tvar/vpoint"><name>manager</name><authenticated>true</authenticated><anonymous>false</anonymous><roles><roles>CARGO_AGENT</roles><roles>CARGO_MANGER</roles></roles></SerializableSecurityContext>
