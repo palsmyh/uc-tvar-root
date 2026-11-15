@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ListN>
-    <String>UseCaseSummary: {LoginUseCase, Variations: [user:manager]}, {WelcomeUseCase, Variations: [default:default]}, {BookingUseCase, Variations: [bookingSaved:savedOK]}, {ShowCargoDetailsUseCase, Variations: [trackingId:existing]}, {SelectItineraryUseCase, Variations: [trackingId:existing, selectItinerary:presentCandidateRoutes]}, {AssignRouteUseCase, Variations: [trackingId:existing, viaSpecialRegion:no, bookingSaved:savedOK, routingResult:routingSucceeded]}</String>
+    <String>UseCaseSummary: {LoginUseCase, Variations: [user:manager]}, {WelcomeUseCase, Variations: [cargoes:all]}, {BookingUseCase, Variations: [bookingSaved:savedOK]}, {ShowCargoDetailsUseCase, Variations: [trackingId:existing]}, {SelectItineraryUseCase, Variations: [trackingId:existing, selectItinerary:presentCandidateRoutes]}, {AssignRouteUseCase, Variations: [trackingId:existing, viaSpecialRegion:no, bookingSaved:savedOK, routingResult:routingSucceeded]}</String>
 </ListN>
