@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entries>
+    <entry locator="id" id="trackingId" value="388E5DCD"/>
+    <entry locator="id" id="origin" value="CNHKG"/>
+    <entry locator="id" id="destination" value="AUMEL"/>
+    <entry locator="id" id="arrivalDeadline" value="29/12/2026"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Details for cargo&quot;]" value="Details for cargo"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Origin&quot;]" value="Origin"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Destination&quot;]" value="Destination"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Arrival deadline&quot;]" value="Arrival deadline"/>
+</entries>

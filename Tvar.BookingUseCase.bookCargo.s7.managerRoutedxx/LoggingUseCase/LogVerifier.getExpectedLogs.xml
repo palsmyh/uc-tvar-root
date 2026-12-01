@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListN>
+     <String>UseCaseSummary: {LoginUseCase, Variations: [user:manager]}, {WelcomeUseCase, Variations: [cargoes:all]}, {BookingUseCase, Variations: [bookingSaved:savedOK]}, {ShowCargoDetailsUseCase, Variations: [trackingId:existing, trackingId:alreadyRouted]}</String>
+</ListN>

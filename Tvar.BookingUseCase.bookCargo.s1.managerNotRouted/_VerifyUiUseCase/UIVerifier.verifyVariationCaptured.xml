@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entries>
+    <entry locator="id" id="trackingId" value="388E5DCD"/>
+    <entry locator="id" id="origin" value="CNHKG"/>
+    <entry locator="id" id="destination" value="AUMEL"/>
+    <entry locator="id" id="arrivalDeadline" value="29/12/2026"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Details for cargo&quot;]" value="Details for cargo"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Origin&quot;]" value="Origin"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Destination&quot;]" value="Destination"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Arrival deadline&quot;]" value="Arrival deadline"/>
+    <entry locator="xpath" id="//div[normalize-space(text())=&quot;This cargo is currently routed.&quot;]" value="This cargo is currently routed."/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[1]" value="Voyage"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[2]" value="From"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[3]" value="Load on"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[4]" value="To"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[5]" value="Unload on"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[1]" value="0301S"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[2]" value="CNHKG"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[3]" value="22-08-2026 01:43"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[4]" value="CNSHA"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[5]" value="23-08-2026 03:15"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[2]" value="CNSHA"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[3]" value="25-08-2026 10:39"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[4]" value="USCHI"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[5]" value="26-08-2026 16:10"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[2]" value="USCHI"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[3]" value="28-08-2026 20:58"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[4]" value="NLRTM"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[5]" value="30-08-2026 02:36"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[5]/*[2]" value="NLRTM"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[5]/*[3]" value="01-09-2026 10:34"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[5]/*[4]" value="JNTKO"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[5]/*[5]" value="02-09-2026 03:48"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[6]/*[2]" value="JNTKO"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[6]/*[3]" value="04-09-2026 09:20"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[6]/*[4]" value="FIHEL"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[6]/*[5]" value="05-09-2026 17:21"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[7]/*[2]" value="FIHEL"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[7]/*[3]" value="07-09-2026 14:30"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[7]/*[4]" value="AUMEL"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[7]/*[5]" value="08-09-2026 12:47"/>
+</entries>

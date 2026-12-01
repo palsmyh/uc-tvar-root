@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entries>
+    <entry locator="id" id="errorMessage" value="Forbidden: user does not have permission to route through this itinerary"/>
+</entries>

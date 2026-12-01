@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entries>
+    <entry locator="id" id="trackingId" value="388E5DCD"/>
+    <entry locator="id" id="origin" value="CNHKG"/>
+    <entry locator="id" id="destination" value="AUMEL"/>
+    <entry locator="id" id="arrivalDeadline" value="29/12/2026"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Details for cargo&quot;]" value="Details for cargo"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Origin&quot;]" value="Origin"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Destination&quot;]" value="Destination"/>
+    <entry locator="xpath" id="//label[normalize-space(text())=&quot;Arrival deadline&quot;]" value="Arrival deadline"/>
+    <entry locator="xpath" id="//div[normalize-space(text())=&quot;This cargo is currently routed.&quot;]" value="This cargo is currently routed."/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[1]" value="Voyage"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[2]" value="From"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[3]" value="Load on"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[4]" value="To"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[1]/*[5]" value="Unload on"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[1]" value="0301S"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[2]" value="CNHKG"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[3]" value="04-07-2026 08:00"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[4]" value="SESTO"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[2]/*[5]" value="05-07-2026 03:32"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[1]" value="0301S"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[2]" value="SESTO"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[3]" value="07-07-2026 02:33"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[4]" value="CNHGH"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[3]/*[5]" value="07-07-2026 19:51"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[1]" value="0400S"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[2]" value="CNHGH"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[3]" value="09-07-2026 18:33"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[4]" value="AUMEL"/>
+    <entry locator="xpath" id="((//table)[1]//tr)[4]/*[5]" value="10-07-2026 14:32"/>
+</entries>

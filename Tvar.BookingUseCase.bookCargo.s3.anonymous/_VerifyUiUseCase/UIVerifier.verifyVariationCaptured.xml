@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entries>
+    <entry locator="id" id="login" value="Login"/>
+    <entry locator="id" id="errorMessage" value="Access denied: user does not have a required role: CARGO_AGENT"/>
+    <entry locator="xpath" id="//span[normalize-space(text())=&quot;To login use&quot;]" value="To login use"/>
+    <entry locator="xpath" id="//b[normalize-space(text())=&quot;agent&quot;]" value="agent"/>
+    <entry locator="xpath" id="//b[normalize-space(text())=&quot;manger&quot;]" value="manger"/>
+    <entry locator="xpath" id="//b[normalize-space(text())=&quot;test&quot;]" value="test"/>
+</entries>
