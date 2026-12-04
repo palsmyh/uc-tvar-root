@@ -1,0 +1,8 @@
+<emptyPlaceholder>
+    <name>agent</name>
+    <authenticated>true</authenticated>
+    <anonymous>false</anonymous>
+    <roles>
+        <roles>CARGO_AGENT</roles>
+    </roles>
+</emptyPlaceholder>

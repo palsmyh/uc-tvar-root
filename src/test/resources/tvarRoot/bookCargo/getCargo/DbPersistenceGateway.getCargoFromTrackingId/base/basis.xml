@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CargoDbEntity xmlns:tvar="http://tvar/vpoint">
+    <tvar:unloadTime></tvar:unloadTime>
+    <trackingId><tvar:trackingId></tvar:trackingId></trackingId>
+    <origin>CNHKG</origin>
+    <delivery>
+        <tvar:delivery></tvar:delivery>
+    </delivery>
+
+    <routeSpecification>
+        <tvar:route></tvar:route>
+    </routeSpecification>
+    <!-- <legs> -->
+        <tvar:legs></tvar:legs>
+    <!-- </legs> -->
+    <version>0</version>
+</CargoDbEntity>
+
+

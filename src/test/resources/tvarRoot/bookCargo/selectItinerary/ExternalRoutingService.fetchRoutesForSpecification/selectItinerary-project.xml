@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vpoint-config>
+    <rootDir>./src/test/resources/tvarRoot/bookCargo/</rootDir>
+    <name>selectItinerary</name>
+    <basedir>ExternalRoutingService.fetchRoutesForSpecification/base</basedir>
+    <excelfile>../BookCargo.xlsx</excelfile>
+    <testCaseColumnName>Testcase</testCaseColumnName>
+    <verifyOptionsSheetName>verifiser</verifyOptionsSheetName>
+    <testCasesExcelSheetName>selectItinerary</testCasesExcelSheetName>
+    <baseXslFilename>base.xslt</baseXslFilename>
+    <destXslFilename>destfile.xslt</destXslFilename>
+    <tmpSubdir>target/tmp/AssignRouteUseCase/ExternalRoutingService.fetchRoutesForSpecification</tmpSubdir>
+    <commonXmlBaseFile>basis.xml</commonXmlBaseFile>
+    <mergeXslt>merge.xslt</mergeXslt>
+    <templateSubdir>templates</templateSubdir>
+    <startrow>3</startrow>
+    <createScenarios>false</createScenarios>
+    <constructedPersistence>ExternalRoutingService.fetchRoutesForSpecification</constructedPersistence>
+</vpoint-config>
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vpoint-config>
+    <rootDir>./src/test/resources/tvarRoot/bookCargo/</rootDir>
+        <name>login</name>
+        <basedir>CargoSecurityAdapter.getSecurityContextAuthentication/base</basedir>
+        <excelfile>..\BookCargo.xlsx</excelfile>
+        <testCaseColumnName>Testcase</testCaseColumnName>
+        <verifyOptionsSheetName>verifiser</verifyOptionsSheetName>
+        <testCasesExcelSheetName>login3</testCasesExcelSheetName>
+        <baseXslFilename>base.xslt</baseXslFilename>
+        <destXslFilename>destfile.xslt</destXslFilename>
+        <tmpSubdir>target/tmp/login/CargoSecurityAdapter.getSecurityContextAuthentication</tmpSubdir>
+        <commonXmlBaseFile>basis.xml</commonXmlBaseFile>
+        <mergeXslt>merge.xslt</mergeXslt>
+        <templateSubdir>templates</templateSubdir>
+        <startrow>3</startrow>
+        <createScenarios>false</createScenarios>
+        <constructedPersistence>CargoSecurityAdapter.getSecurityContextAuthentication</constructedPersistence>
+</vpoint-config>

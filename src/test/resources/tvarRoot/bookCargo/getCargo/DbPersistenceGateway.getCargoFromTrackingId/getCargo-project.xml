@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vpoint-config>
+    <rootDir>./src/test/resources/tvarRoot/bookCargo/</rootDir>
+        <name>getCargo</name>
+        <basedir>DbPersistenceGateway.getCargoFromTrackingId/base</basedir>
+        <excelfile>../BookCargo.xlsx</excelfile>
+        <testCaseColumnName>Testcase</testCaseColumnName>
+        <verifyOptionsSheetName>verifiser</verifyOptionsSheetName>
+        <testCasesExcelSheetName>getCargoFromTrackingId</testCasesExcelSheetName>
+        <baseXslFilename>base.xslt</baseXslFilename>
+        <destXslFilename>destfile.xslt</destXslFilename>
+        <tmpSubdir>target/tmp/ShowCargoDetailsUseCase/DbPersistenceGateway.getCargoFromTrackingId</tmpSubdir>
+        <commonXmlBaseFile>basis.xml</commonXmlBaseFile>
+        <mergeXslt>merge.xslt</mergeXslt>
+        <templateSubdir>templates</templateSubdir>
+        <startrow>3</startrow>
+        <createScenarios>false</createScenarios>
+        <constructedPersistence>DbPersistenceGateway.getCargoFromTrackingId</constructedPersistence>
+</vpoint-config>

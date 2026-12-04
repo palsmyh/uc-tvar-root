@@ -1,0 +1,15 @@
+<emptyPlaceholder>
+    <transportStatus>NOT_RECEIVED</transportStatus>
+    <lastKnownLocation/>
+    <currentVoyage/>
+    <eta>2026-09-08T10:47:47.980Z</eta>
+    <routingStatus>ROUTED</routingStatus>
+    <misdirected>false</misdirected>
+    <nextExpectedActivity>
+        <type>RECEIVE</type>
+        <location>
+            <code>CNHKG</code>
+        </location>
+        <voyageNumber/>
+    </nextExpectedActivity>
+</emptyPlaceholder>

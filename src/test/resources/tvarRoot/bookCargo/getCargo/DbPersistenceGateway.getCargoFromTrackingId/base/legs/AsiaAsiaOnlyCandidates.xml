@@ -1,0 +1,19 @@
+<emptyPlaceholder>
+    <legs>
+        <cargoTrackingId>388E5DCD</cargoTrackingId>
+        <voyageNumber>0301S</voyageNumber>
+        <loadLocation>CNHKG</loadLocation>
+        <unloadLocation>JNTKO</unloadLocation>
+        <loadTime>2026-07-04T06:00:00.953Z</loadTime>
+        <unloadTime>2026-07-05T01:32:00.953Z</unloadTime>
+    </legs>
+    <legs>
+        <cargoTrackingId>388E5DCD</cargoTrackingId>
+        <voyageNumber>0301S</voyageNumber>
+        <loadLocation>JNTKO</loadLocation>
+        <unloadLocation>AUMEL</unloadLocation>
+        <loadTime>2026-07-09T16:33:00.953Z</loadTime>
+        <unloadTime>2026-07-10T12:32:00.953Z</unloadTime>
+    </legs>
+
+</emptyPlaceholder>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Objects xmlns:tvar="http://tvar/vpoint">
+    <item>
+        <trackingId>
+            <id>388E5DCD</id>
+        </trackingId>
+        <tvar:fromTo></tvar:fromTo>
+        <delivery>
+            <tvar:delivery></tvar:delivery>
+        </delivery>
+        <routeSpecification>
+            <tvar:fromTo></tvar:fromTo>
+            <tvar:arrivalDeadline></tvar:arrivalDeadline>
+        </routeSpecification>
+        <itinerary>
+            <!-- no itinerary in first save
+            <tvar:itinerary></tvar:itinerary>
+            -->
+        </itinerary>
+        <version>
+            <!--
+            <tvar:version></tvar:version>
+            -->
+        </version>
+        <tvar:routed></tvar:routed>
+    </item>
+</Objects>

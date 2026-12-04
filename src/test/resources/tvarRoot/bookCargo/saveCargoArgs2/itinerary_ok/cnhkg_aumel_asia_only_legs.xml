@@ -1,0 +1,37 @@
+<emptyPlaceholder>
+    <!--cnhkg_aumel_asia_only_legs.xml -->
+        <legs>
+            <legs>
+                <cargoTrackingId>
+                    <id>388E5DCD</id>
+                </cargoTrackingId>
+                <voyageNumber>
+                    <number>0100S</number>
+                </voyageNumber>
+                <loadLocation>
+                    <code>CNHKG</code>
+                </loadLocation>
+                <unloadLocation>
+                    <code>JNTKO</code>
+                </unloadLocation>
+                <loadTime>2026-09-03T18:34:54.194Z</loadTime>
+                <unloadTime>2026-09-04T16:42:54.194Z</unloadTime>
+            </legs>
+            <legs>
+                <cargoTrackingId>
+                    <id>388E5DCD</id>
+                </cargoTrackingId>
+                <voyageNumber>
+                    <number>0100S</number>
+                </voyageNumber>
+                <loadLocation>
+                    <code>JNTKO</code>
+                </loadLocation>
+                <unloadLocation>
+                    <code>AUMEL</code>
+                </unloadLocation>
+                <loadTime>2026-09-10T08:09:54.194Z</loadTime>
+                <unloadTime>2026-09-11T02:58:54.194Z</unloadTime>
+            </legs>
+        </legs>
+</emptyPlaceholder>

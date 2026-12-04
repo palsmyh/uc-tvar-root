@@ -1,0 +1,15 @@
+
+<emptyPlaceholder>
+    <transportStatus>NOT_RECEIVED</transportStatus>
+    <lastKnownLocation/>
+    <currentVoyage/>
+    <eta>2026-07-10T12:32:00.953Z</eta>
+    <routingStatus>ROUTED</routingStatus>
+    <misdirected>false</misdirected>
+    <nextExpectedActivity>
+        <type>RECEIVE</type>
+        <location>CNHKG</location>
+        <voyageNumber/>
+    </nextExpectedActivity>
+    <!--3_routedNotReceivedNextReceive.xml -->
+</emptyPlaceholder>

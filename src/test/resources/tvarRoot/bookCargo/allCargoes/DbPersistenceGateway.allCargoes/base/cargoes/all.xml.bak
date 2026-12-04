@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emptyPlaceholder>
+    <item>
+        <trackingId>9B29AAE2</trackingId>
+        <origin>Tokyo</origin>
+        <destination>Melbourne</destination>
+        <routed>false</routed>
+    </item>
+    <item>
+        <trackingId>14F8145C</trackingId>
+        <origin>Tokyo</origin>
+        <destination>Göteborg</destination>
+        <routed>false</routed>
+    </item>
+    <item>
+        <trackingId>F1560F9C</trackingId>
+        <origin>Tokyo</origin>
+        <destination>Göteborg</destination>
+        <routed>false</routed>
+    </item>
+    <item>
+        <trackingId>45F8B84A</trackingId>
+        <origin>Tokyo</origin>
+        <destination>Rotterdam</destination>
+        <routed>false</routed>
+    </item>
+</emptyPlaceholder>

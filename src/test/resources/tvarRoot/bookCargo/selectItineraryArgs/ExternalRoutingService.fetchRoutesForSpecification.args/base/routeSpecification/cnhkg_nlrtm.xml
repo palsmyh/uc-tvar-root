@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routeSpecification>
+    <origin>
+        <code>CNHKG</code>
+    </origin>
+    <destination>
+        <code>NLRTM</code>
+    </destination>
+</routeSpecification>
+
