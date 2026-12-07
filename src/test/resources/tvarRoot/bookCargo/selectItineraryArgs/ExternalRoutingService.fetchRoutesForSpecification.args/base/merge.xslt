@@ -10,7 +10,6 @@
   <xsl:template match="tvar:arrivalDeadline">
     <xsl:apply-templates select="document(concat(.,'.xml'))"/>
   </xsl:template>
-
   <xsl:template match="node()[not(name()='emptyPlaceholder')]|@*">
     <xsl:copy>
       <xsl:apply-templates select="node()|@*" />

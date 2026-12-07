@@ -1,9 +1,0 @@
-<emptyPlaceholder>
-    <transportStatus>NOT_RECEIVED</transportStatus>
-    <lastKnownLocation/>
-    <currentVoyage/>
-    <eta/>
-    <routingStatus>NOT_ROUTED</routingStatus>
-    <misdirected>false</misdirected>
-    <nextExpectedActivity/>
-</emptyPlaceholder>
