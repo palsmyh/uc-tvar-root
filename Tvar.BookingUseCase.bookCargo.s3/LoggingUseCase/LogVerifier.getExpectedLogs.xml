@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListN>
+    <String>Error presented to user: Access denied: user does not have a required role: CARGO_AGENT</String>
+    <String>UseCaseSummary: {WelcomeUseCase, Variations: [cargoes:all]}, {HandleError, Variations: [standard:standard]}</String>
+</ListN>

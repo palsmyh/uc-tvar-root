@@ -3,7 +3,7 @@
     <transportStatus>NOT_RECEIVED</transportStatus>
     <lastKnownLocation/>
     <currentVoyage/>
-    <eta>2026-07-10T12:32:00.953Z</eta>
+    <eta><tvar:eta></tvar:eta></eta>
     <routingStatus>ROUTED</routingStatus>
     <misdirected>false</misdirected>
     <nextExpectedActivity>

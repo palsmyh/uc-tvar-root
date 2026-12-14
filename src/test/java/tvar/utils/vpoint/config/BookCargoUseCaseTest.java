@@ -47,14 +47,16 @@ public class BookCargoUseCaseTest {
 
     private static List<String> allProjects = List.of(
 
-            loginProjectFile, loginProjectFile2, loginProjectFile3,
+            loginProjectFile,
+            loginProjectFile2, loginProjectFile3,
             allCargoes,
             allLocationsProject,
             bookArgs,
             nextTrackingId,
             getCargoProject,
             getCargoProject2,
-            getCargoArgs, getCargoArgs2,
+            getCargoArgs,
+            getCargoArgs2,
             saveCargo,
             saveCargoArgs,
             saveCargoArgs2,

@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Objects xmlns:tvar="http://tvar/vpoint">
     <item>
+        <tvar:eta></tvar:eta>
+        <tvar:unloadTime></tvar:unloadTime>
         <trackingId>
             <id>388E5DCD</id>
         </trackingId>
         <tvar:fromTo></tvar:fromTo>
         <delivery>
             <tvar:delivery></tvar:delivery>
+
+        <nextExpectedActivity>
+            <tvar:nextExpectedActivity></tvar:nextExpectedActivity>
+        </nextExpectedActivity>
         </delivery>
         <routeSpecification>
             <tvar:fromTo></tvar:fromTo>

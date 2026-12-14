@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ListN  xmlns:tvar="http://tvar/vpoint">
     <tvar:loadTime></tvar:loadTime>
+    <tvar:unloadTime></tvar:unloadTime>
     <item>
        <tvar:alternativeRoutes></tvar:alternativeRoutes>
 

@@ -7,6 +7,10 @@
         <tvar:fromTo></tvar:fromTo>
         <delivery>
             <tvar:delivery></tvar:delivery>
+
+        <nextExpectedActivity>
+            <tvar:nextExpectedActivity></tvar:nextExpectedActivity>
+        </nextExpectedActivity>
         </delivery>
         <routeSpecification>
             <tvar:fromTo></tvar:fromTo>

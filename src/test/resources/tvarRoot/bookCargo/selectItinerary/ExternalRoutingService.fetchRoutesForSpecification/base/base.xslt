@@ -10,6 +10,9 @@
   <xsl:template match="tvar:loadTime">
     <tvar:param name="loadTime">./loadTime/loadTimeXX</tvar:param>
   </xsl:template>
+  <xsl:template match="tvar:unloadTime">
+    <tvar:param name="unloadTime">./unloadTime/unloadTimeXX</tvar:param>
+  </xsl:template>
   <xsl:template match="node()|@*">
     <xsl:copy>
       <xsl:apply-templates select="node()|@*"/>

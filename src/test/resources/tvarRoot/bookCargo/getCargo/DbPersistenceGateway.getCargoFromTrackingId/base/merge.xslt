@@ -5,6 +5,10 @@
   <xsl:template match="/">
     <xsl:apply-templates/>
   </xsl:template>
+  <xsl:variable name="eta" select="//tvar:param[@name='eta']"/>
+  <xsl:template match="/">
+    <xsl:apply-templates/>
+  </xsl:template>
   <xsl:template match="tvar:args">
     <xsl:apply-templates select="document(concat(.,'.xml'))"/>
   </xsl:template>
@@ -20,6 +24,10 @@
   <xsl:template match="tvar:param"/>
   <xsl:template match="tvar:unloadTime">
     <xsl:apply-templates select="document(concat($unloadTime,'.xml'))"/>
+  </xsl:template>
+  <xsl:template match="tvar:param"/>
+  <xsl:template match="tvar:eta">
+    <xsl:apply-templates select="document(concat($eta,'.xml'))"/>
   </xsl:template>
   <xsl:template match="node()[not(name()='emptyPlaceholder')]|@*">
     <xsl:copy>

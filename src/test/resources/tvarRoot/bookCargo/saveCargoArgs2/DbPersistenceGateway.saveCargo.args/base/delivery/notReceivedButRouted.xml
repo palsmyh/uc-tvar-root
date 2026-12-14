@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emptyPlaceholder xmlns:tvar="http://tvar/vpoint">
+    <transportStatus>NOT_RECEIVED</transportStatus>
+    <lastKnownLocation/>
+    <currentVoyage/>
+    <!--
+    <eta>2026-09-11T02:58:54.194Z</eta>
+    -->
+    <tvar:eta></tvar:eta>
+    <routingStatus>ROUTED</routingStatus>
+    <misdirected>false</misdirected>
+</emptyPlaceholder>

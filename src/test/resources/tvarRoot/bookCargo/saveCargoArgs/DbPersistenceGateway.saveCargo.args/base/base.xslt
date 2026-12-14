@@ -5,6 +5,7 @@
   <xsl:template match="/">
     <xsl:apply-templates/>
   </xsl:template>
+  <xsl:variable name="eta" select="//tvar:param[@name='eta']"/>
 
   <xsl:template match="tvar:fromTo">
     <tvar:fromTo>./fromto/fromToXX</tvar:fromTo>
@@ -15,16 +16,19 @@
   <xsl:template match="tvar:delivery">
     <tvar:delivery>./delivery/deliveryXX</tvar:delivery>
   </xsl:template>
-  <!--
-  <xsl:template match="tvar:itinerary">
-    <tvar:itinerary>./itinerary/itineraryXX</tvar:itinerary>
+
+  <xsl:template match="tvar:nextExpectedActivity">
+    <tvar:nextExpectedActivity>./nextExpectedActivity/nextExpectedActivityXX</tvar:nextExpectedActivity>
   </xsl:template>
-  -->
   <xsl:template match="tvar:routed">
     <tvar:routed>./routed/routedXX</tvar:routed>
   </xsl:template>
   <xsl:template match="tvar:version">
     <tvar:version>./version/versionXX</tvar:version>
+  </xsl:template>
+  <xsl:template match="tvar:param"/>
+  <xsl:template match="tvar:eta">
+    <xsl:apply-templates select="document(concat(eta,'.xml'))"/>
   </xsl:template>
   <xsl:template match="node()|@*">
     <xsl:copy>
